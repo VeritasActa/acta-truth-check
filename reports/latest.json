@@ -1,6 +1,6 @@
 {
   "instance": "https://veritasacta.com",
-  "timestamp": "2026-12-03T19:06:55.554Z",
+  "timestamp": "2026-12-04T14:07:12.070Z",
   "summary": {
     "total": 25,
     "pass": 23,
@@ -67,7 +67,7 @@
     {
       "check": "anchor_fresh",
       "level": "pass",
-      "detail": "19.1 hours old"
+      "detail": "14.1 hours old"
     },
     {
       "check": "anchor_known_key",
@@ -103,7 +103,7 @@
     {
       "check": "witness_matches_anchor",
       "level": "fail",
-      "error": "witness: 2026-09-24T00:00:26.673Z, anchor: 2026-12-03T00:00:12.187Z"
+      "error": "witness: 2026-09-24T00:00:26.673Z, anchor: 2026-12-04T00:00:10.660Z"
     },
     {
       "check": "conformance_anchor_signed",
