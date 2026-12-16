@@ -1,6 +1,6 @@
 {
   "instance": "https://veritasacta.com",
-  "timestamp": "2026-12-16T16:25:50.314Z",
+  "timestamp": "2026-12-16T23:37:12.009Z",
   "summary": {
     "total": 25,
     "pass": 23,
@@ -67,7 +67,7 @@
     {
       "check": "anchor_fresh",
       "level": "pass",
-      "detail": "16.4 hours old"
+      "detail": "23.6 hours old"
     },
     {
       "check": "anchor_known_key",
